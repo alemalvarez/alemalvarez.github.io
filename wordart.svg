@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="170" viewBox="0 0 600 170">
+  <defs>
+    <linearGradient id="rainbow" gradientUnits="userSpaceOnUse" x1="30" y1="0" x2="570" y2="0">
+      <stop offset="0" stop-color="#ff0000"/>
+      <stop offset="0.2" stop-color="#ff9900"/>
+      <stop offset="0.4" stop-color="#ffee00"/>
+      <stop offset="0.6" stop-color="#33cc00"/>
+      <stop offset="0.8" stop-color="#0066ff"/>
+      <stop offset="1" stop-color="#9900cc"/>
+    </linearGradient>
+    <path id="arch" d="M 30,150 Q 300,20 570,150"/>
+  </defs>
+
+  <!-- drop shadow -->
+  <g transform="translate(9,9)" fill="#a0a0a0">
+    <text font-family="Arial Black, Arial, Helvetica, sans-serif" font-size="58" font-weight="900">
+      <textPath href="#arch" startOffset="50%" text-anchor="middle" textLength="520" lengthAdjust="spacingAndGlyphs">Alejandro Mata</textPath>
+    </text>
+  </g>
+
+  <!-- extrusion -->
+  <g fill="#202060">
+    <text transform="translate(4,4)" font-family="Arial Black, Arial, Helvetica, sans-serif" font-size="58" font-weight="900"><textPath href="#arch" startOffset="50%" text-anchor="middle" textLength="520" lengthAdjust="spacingAndGlyphs">Alejandro Mata</textPath></text>
+    <text transform="translate(3,3)" font-family="Arial Black, Arial, Helvetica, sans-serif" font-size="58" font-weight="900"><textPath href="#arch" startOffset="50%" text-anchor="middle" textLength="520" lengthAdjust="spacingAndGlyphs">Alejandro Mata</textPath></text>
+    <text transform="translate(2,2)" font-family="Arial Black, Arial, Helvetica, sans-serif" font-size="58" font-weight="900"><textPath href="#arch" startOffset="50%" text-anchor="middle" textLength="520" lengthAdjust="spacingAndGlyphs">Alejandro Mata</textPath></text>
+    <text transform="translate(1,1)" font-family="Arial Black, Arial, Helvetica, sans-serif" font-size="58" font-weight="900"><textPath href="#arch" startOffset="50%" text-anchor="middle" textLength="520" lengthAdjust="spacingAndGlyphs">Alejandro Mata</textPath></text>
+  </g>
+
+  <!-- face -->
+  <text fill="url(#rainbow)" stroke="#000000" stroke-width="1.5" font-family="Arial Black, Arial, Helvetica, sans-serif" font-size="58" font-weight="900">
+    <textPath href="#arch" startOffset="50%" text-anchor="middle" textLength="520" lengthAdjust="spacingAndGlyphs">Alejandro Mata</textPath>
+  </text>
+</svg>
